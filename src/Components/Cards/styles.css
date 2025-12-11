@@ -1,0 +1,33 @@
+.dsct-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  border: 1px solid var(--dsct-color-bg-secundary);
+  align-items: center;
+  margin: 25px 0 0 0;
+}
+
+.dsct-card img {
+  width: 260px;
+  margin: 10px;
+}
+
+.dsct-card p {
+  color: var(--dsct-color-font-secundary);
+  font-size: 16px;
+  font-style: Bold;
+  margin-bottom: 5px;
+}
+
+@media (min-width: 320px) {
+  .dsct-card img {
+    width: 391px;
+    margin: 20px 100px;
+  }
+  .dsct-card p {
+    color: var(--dsct-color-font-secundary);
+    font-size: 20px;
+    font-style: Bold;
+    margin-bottom: 5px;
+  }
+}

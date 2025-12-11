@@ -1,0 +1,33 @@
+#dsct-comments-section {
+  background-color: var(--dsct-color-bg-terciary);
+  width: 100%;
+}
+
+.dsct-comments-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 25px 0 0 0;
+  padding: 0 15px;
+}
+
+.dsct-comments-container h3 {
+  color: var(--dsct-color-font-secundary);
+  font-size: 20px;
+  padding: 20px;
+}
+
+@media (min-width: 320px) {
+  .dsct-comments-container h3 {
+    color: var(--dsct-color-font-secundary);
+    font-size: 32px;
+    padding: 30px;
+  }
+  .dsct-comments-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 25px 0 0 0;
+    padding: 0 200px;
+  }
+}

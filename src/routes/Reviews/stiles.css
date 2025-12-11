@@ -1,0 +1,35 @@
+#dsct-reviews-section {
+  display: flex;
+  justify-content: center;
+  min-height: 576px;
+}
+
+.dsct-reviews-main {
+  padding-top: 10px;
+}
+
+.dsct-reviews-cards-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+}
+
+.dsct-reviews-cards-container h2 {
+  color: var(--dsct-color-font-secundary);
+  font-size: 20px;
+  font-style: Bold;
+}
+
+@media (min-width: 320px) {
+  .dsct-reviews-main {
+    padding-top: 20px;
+  }
+  .dsct-reviews-cards-container h2 {
+    color: var(--dsct-color-font-secundary);
+    font-size: 32px;
+    font-style: Bold;
+  }
+}
