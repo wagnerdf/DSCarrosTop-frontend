@@ -8,18 +8,21 @@ export default function Reviews() {
   return (
     <>
       <Header />
+
       <main className="dsct-reviews-main">
-        <section id="dsct-reviews-section" className="dsct-container">
-          <div className="dsct-reviews-cards-container">
-            <h2>Venha nos visitar</h2>
-            <Cards />
-            <Cards />
-          </div>
-          <div>
-            <Comments />
-          </div>
-          <div>
-            <Footer />
+        <section id="dsct-reviews-section">
+          <div className="dsct-container">
+            <div className="dsct-reviews-cards-container">
+              <h3>Venha nos visitar</h3>
+              <Cards />
+              <Cards />
+            </div>
+            <div>
+              <Comments />
+            </div>
+            <div>
+              <Footer />
+            </div>
           </div>
         </section>
       </main>

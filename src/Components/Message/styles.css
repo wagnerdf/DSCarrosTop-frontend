@@ -1,16 +1,10 @@
-.dsct-message-espacamento {
-  padding-bottom: 20px;
-}
-
 .dsct-message-box {
-  width: 100%;
-  background-color: var(--dsct-color-bg-primary);
   border: 1px solid var(--dsct-color-bg-secundary);
   border-radius: 12px;
-  padding: 20px;
-  line-height: 22px;
-  margin-bottom: 20px;
-  box-sizing: border-box;
+  padding: 20px 20px;
+  background-color: var(--dsct-color-bg-primary);
+  margin: 10px 0;
+  color: var(--dsct-color-font-tertiary);
 }
 
 .dsct-message-box p {

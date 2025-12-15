@@ -2,9 +2,13 @@ import "./styles.css";
 
 export default function Footer() {
   return (
-    <footer className="dsct-footer-container">
-      <p className="dsct-footer-handle">@dscarrost0p</p>
-      <p className="dsct-footer-address">Rua da Pipoca, 150</p>
+    <footer>
+      <div className="dsct-container dsct-footer-content">
+        <a href="#">@dscarrostop</a>
+        <address>
+          <i>Rua da Pipoca, 150</i>
+        </address>
+      </div>
     </footer>
   );
 }

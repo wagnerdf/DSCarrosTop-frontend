@@ -4,7 +4,7 @@ import "./styles.css";
 export default function Comments() {
   return (
     <>
-      <section id="dsct-comments-section">
+      <div className="dsct-container">
         <div className="dsct-comments-container">
           <h3>O que estão dizendo</h3>
           <Message />
@@ -13,7 +13,7 @@ export default function Comments() {
           <Message />
           <Message />
         </div>
-      </section>
+      </div>
     </>
   );
 }

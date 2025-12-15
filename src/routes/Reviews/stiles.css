@@ -10,26 +10,25 @@
 
 .dsct-reviews-cards-container {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
-  height: 100%;
-  text-align: center;
+  flex-direction: column;
 }
 
-.dsct-reviews-cards-container h2 {
+.dsct-reviews-cards-container h3 {
   color: var(--dsct-color-font-secundary);
+  text-align: center;
   font-size: 20px;
-  font-style: Bold;
+  margin-bottom: 5px;
+  margin-top: 5px;
 }
 
 @media (min-width: 320px) {
   .dsct-reviews-main {
     padding-top: 20px;
   }
-  .dsct-reviews-cards-container h2 {
+  .dsct-reviews-cards-container h3 {
     color: var(--dsct-color-font-secundary);
+    text-align: center;
     font-size: 32px;
-    font-style: Bold;
   }
 }

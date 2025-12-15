@@ -3,10 +3,11 @@
 :root {
   --dsct-color-bg-primary: #ffffff;
   --dsct-color-bg-secundary: #3c9af0;
-  --dsct-color-bg-terciary: #c8c8c8;
+  --dsct-color-bg-tertiary: #c8c8c8;
 
   --dsct-color-font-primary: #ffffff;
   --dsct-color-font-secundary: #5e5e5e;
+  --dsct-color-font-tertiary: #3c9af0;
 }
 
 * {
@@ -29,8 +30,5 @@ body {
 
 .dsct-container {
   width: 100%;
-  max-width: 1, 200px;
   margin: 0 auto;
-  display: flex;
-  flex-direction: column;
 }
